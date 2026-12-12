@@ -4,6 +4,10 @@ col
 	{mso-width-source:auto;}
 br
 	{mso-data-placement:same-cell;}
+.style47
+	{mso-number-format:"_-* \#\,\#\#0\.00_-\;\\-* \#\,\#\#0\.00_-\;_-* \0022-\0022??_-\;_-\@_-";
+	mso-style-name:Comma;
+	mso-style-id:3;}
 .style0
 	{mso-number-format:General;
 	text-align:general;
@@ -212,4 +216,36 @@ td
 	mso-number-format:"\@";
 	border:.5pt solid windowtext;
 	background:white;
+	mso-pattern:black none;}
+.xl93
+	{mso-style-parent:style47;
+	mso-number-format:"_-* \#\,\#\#0\.00_-\;\\-* \#\,\#\#0\.00_-\;_-* \0022-\0022??_-\;_-\@_-";
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:black none;}
+.xl94
+	{mso-style-parent:style47;
+	mso-number-format:"_-* \#\,\#\#0\.00_-\;\\-* \#\,\#\#0\.00_-\;_-* \0022-\0022??_-\;_-\@_-";
+	background:yellow;
+	mso-pattern:black none;}
+.xl95
+	{mso-style-parent:style47;
+	mso-number-format:"\#\,\#\#0_ \;\\-\#\,\#\#0\\ ";
+	border:.5pt solid windowtext;
+	background:yellow;
+	mso-pattern:black none;}
+.xl96
+	{mso-style-parent:style47;
+	mso-number-format:"\#\,\#\#0_ \;\\-\#\,\#\#0\\ ";
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	background:yellow;
+	mso-pattern:black none;}
+.xl97
+	{mso-style-parent:style0;
+	mso-number-format:"\#\,\#\#0_ \;\\-\#\,\#\#0\\ ";
+	border:.5pt solid windowtext;
+	background:yellow;
 	mso-pattern:black none;}
